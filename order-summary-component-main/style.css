@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Montserrat:ital,wght@1,100&family=Outfit:wght@400;700&family=Red+Hat+Display:wght@900&display=swap');
+body{
+    background-image: url(images/pattern-background-desktop.svg);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color:hsl(225, 100%, 94%); 
+    height:100vh;
+
+}
+.attribution{
+    background-color:white;
+    width:390px;
+    height:auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10px;
+    
+
+}
+.song{
+    width: 100%;
+    overflow: hidden;
+    border-radius:15px 15px 0 0;
+
+}
+
+.books{
+    font-size:16px;
+    font-family:Red Hat Display;
+    color:hsl(224, 23%, 55%);
+    width:300px;
+    margin-left: 50px;
+    margin-bottom:4px;
+}
+.context{
+    font-size:30px;
+    font-family:'Red Hat Display';
+    color:black;
+    font-weight:900;
+    margin-top:10px;
+    margin-bottom: 1px;
+    margin-right:20px;
+}
+.flex{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color:hsl(228, 56%, 98%);
+    width:300px;
+    margin: 20px 0;
+
+   border-radius: 5px;
+    
+}
+.method{
+    width:300px;
+
+    background-color: hsl(245, 75%, 52%);
+    font-family: red hat display;
+    font-size: 16px;
+    font-weight: 700px;
+    border-radius: 5px;
+    color:white;
+    margin-bottom: 20px;
+    
+    
+}
+.order{
+    width:250px;
+    font-size:16px;
+    font-family:red hat display;
+    font-weight:700px;
+    color: hsl(224, 23%, 55%);
+    display:flex;
+    justify-content: center;
+    
+}
+.btn{
+    color:blue;
+    text-decoration:underline;
+    font-family: red hat display;
+}
+.year{
+    color:black;
+    font-family:red hat display;
+    margin-right:25px;
+}
+.over{
+    color: hsl(227, 4%, 41%);
+    margin-right:100px;
+}
+.summarize{
+    padding:2rem;
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+}  
